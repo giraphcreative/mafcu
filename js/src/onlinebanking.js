@@ -1,3 +1,4 @@
+/*
 const passwordInput = document.querySelector('#password');
 const toggleButton = document.querySelector('.toggle-password-mask');
 
@@ -56,3 +57,4 @@ jQuery(document).ready(function($) {
     });
 
 });
+*/
