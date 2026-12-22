@@ -103,6 +103,9 @@
         &.yellow .entry-inner {
             background: rgba( $yellow, .1);
         }
+        &.grey .entry-inner {
+            background: rgba( $grey-light, .2);
+        }
         .entry-thumbnail {
             position: relative;
             a {

@@ -95,10 +95,11 @@
                 "id": ""
             },
             "choices": {
-                "navy": "Navy",
                 "blue": "Blue",
-                "sky": "Sky",
                 "green": "Green",
+                "navy": "Navy",
+                "red": "Red",
+                "sky": "Sky",
                 "yellow": "Yellow"
             },
             "default_value": "green",
@@ -134,12 +135,12 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": 1,
     "ai_description": "",
     "acfe": {
         "autosync": [
             "json"
         ]
     },
-    "modified": 1792075979
+    "modified": 1797894787
 }
